@@ -362,3 +362,6 @@ MigrationBackup/
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
 AdventOfCode/Puzzles/2024/advent-of-code/public/Inputs/*
+
+.vscode/**.*
+.vscode/launch.json

@@ -37,6 +37,17 @@ namespace AdventOfCode.Puzzles
             return result;
         }
 
+        protected char[] ReadInputFileAsCharArraySingle(string inputFilePath)
+        {
+            var text = File.ReadAllText(inputFilePath);
+            var result = new char[text.Length];
+            for (int i = 0; i < text.Length; i++)
+            {
+                result[i] = text[i];
+            }
+            return result;
+        }
+
         protected int[,] ReadInputFileAsIntArray(string inputFilePath)
         {
             var lines = File.ReadAllLines(inputFilePath);

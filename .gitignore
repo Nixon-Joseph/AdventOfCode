@@ -366,3 +366,4 @@ AdventOfCode/Puzzles/2024/advent-of-code/public/Inputs/*
 .vscode/**.*
 .vscode/launch.json
 **/Input.txt
+AdventOfCode/Puzzles/2026/Day6/Grid.txt
